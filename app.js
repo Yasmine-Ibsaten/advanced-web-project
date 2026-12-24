@@ -1,0 +1,2 @@
+
+console.log("Advanced Web Project started!");
